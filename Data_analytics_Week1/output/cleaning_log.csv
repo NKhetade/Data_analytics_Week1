@@ -1,0 +1,9 @@
+Cleaning item,Records affected,Action taken
+Exact duplicate rows,0,Removed exact duplicates; kept the first occurrence.
+Standardized type,All non-missing values,Trimmed whitespace and standardized capitalization.
+Standardized rating,All non-missing values,Trimmed whitespace and standardized capitalization.
+Missing values in director,2634,Filled missing values with 'Unknown'; no information guessed.
+Missing values in cast,825,Filled missing values with 'Unknown'; no information guessed.
+Missing values in country,831,Filled missing values with 'Unknown'; no information guessed.
+date_added format,All rows,Parsed valid dates; invalid or missing dates remain missing.
+release_year data type,All rows,Converted to nullable integer; invalid values remain missing.
